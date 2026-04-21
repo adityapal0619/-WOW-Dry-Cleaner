@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WOW Dry Cleaner | Premium Laundry & Dry Cleaning Service in Chhatarpur & Saket</title>
+
+  <!-- Primary SEO Meta Tags -->
+  <meta name="title" content="WOW Dry Cleaner | Premium Laundry & Dry Cleaning at Your Doorstep">
+  <meta name="description"
+    content="Experience luxury dry cleaning and laundry services in Chhatarpur, Saket, Vasant Kunj, and Ghitorni. First wash FREE! Free pickup and delivery. High-end fabric care.">
+  <meta name="keywords"
+    content="best dry cleaner in Chhatarpur, laundry service in Saket, dry cleaning in Vasant Kunj, laundry pickup and delivery in Ghitorni, affordable dry cleaning near me">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wowdrycleaner.com/">
+  <meta property="og:title" content="WOW Dry Cleaner | Premium Laundry & Dry Cleaning">
+  <meta property="og:description"
+    content="Premium laundry, dry clean, and ironing with 100% cashback offers. Serving South Delhi with high-end care.">
+  <meta property="og:image" content="hero.png">
+
+  <!-- Stylesheets -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Inline Tailwind Config for Custom Colors -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navyPrimary: '#0A1F44',
+            royalBlue: '#1E3A8A',
+            goldAccent: '#C5A059',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-slate-50">
+  <div class="premium-glow top-[-10%] right-[-10%]"></div>
+  <div class="premium-glow bottom-[-10%] left-[-10%]"
+    style="background: radial-gradient(circle, rgba(30, 58, 138, 0.05) 0%, transparent 70%);"></div>
+
+  <!-- Sticky Navbar -->
+  <nav
+    class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-4 px-6 md:px-12 flex justify-between items-center bg-white">
+    <div class="flex items-center gap-2 cursor-pointer">
+      <div class="w-10 h-10 luxury-gradient rounded-lg flex items-center justify-center text-white font-bold text-xl">W
+      </div>
+      <span class="text-navyPrimary font-bold text-2xl tracking-tight">WOW <span class="text-goldAccent font-medium">Dry
+          Cleaner</span></span>
+    </div>
+
+    <div class="hidden lg:flex items-center space-x-8 text-navyPrimary font-medium">
+      <a href="#home" class="hover:text-goldAccent transition">Home</a>
+      <a href="#services" class="hover:text-goldAccent transition">Services</a>
+      <a href="#pricing" class="hover:text-goldAccent transition">Pricing</a>
+      <a href="#areas" class="hover:text-goldAccent transition">Service Areas</a>
+      <a href="#faq" class="hover:text-goldAccent transition">FAQ</a>
+    </div>
+
+    <div class="flex items-center gap-4">
+      <a href="#contact"
+        class="hidden sm:block px-8 py-3 bg-navyPrimary text-white rounded-full font-semibold btn-premium btn-gold-glow">Book
+        Now</a>
+      <button id="mobile-menu-btn" class="lg:hidden text-navyPrimary">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div id="mobile-menu"
+    class="fixed inset-0 bg-white z-[100] hidden flex-col items-center justify-center space-y-8 text-2xl font-bold text-navyPrimary">
+    <button onclick="document.getElementById('mobile-menu').classList.add('hidden')"
+      class="absolute top-8 right-8">✕</button>
+    <a href="#home" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Home</a>
+    <a href="#services" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Services</a>
+    <a href="#pricing" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Pricing</a>
+    <a href="#contact" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Book Now</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative min-h-screen pt-32 pb-20 px-6 md:px-12 flex items-center overflow-hidden">
+    <div class="absolute top-20 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+      <div class="w-[500px] h-[500px] bg-goldAccent rounded-full blur-[100px]"></div>
+    </div>
+
+    <div class="container mx-auto grid lg:grid-cols-2 gap-12 items-center">
+      <div class="reveal-up">
+        <span
+          class="inline-block px-4 py-1.5 bg-goldAccent/10 text-goldAccent font-semibold rounded-full mb-6 border border-goldAccent/20">
+          ✨ First Wash FREE / 100% Cashback
+        </span>
+        <h1 class="text-5xl md:text-7xl font-bold text-navyPrimary leading-[1.1] mb-6">
+          Premium Laundry & <br> <span class="gold-text-gradient">Dry Cleaning</span> at Your Doorstep
+        </h1>
+        <p class="text-xl text-slate-600 mb-10 max-w-lg leading-relaxed">
+          Exquisite fabric care tailored for the modern lifestyle. Serving elite residents in <b>Chhatarpur, Saket,
+            Vasant Kunj, and Ghitorni</b>.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center gap-6 mt-8">
+          <a href="#contact"
+            class="btn-premium px-10 py-5 luxury-gradient text-white rounded-2xl font-bold uppercase tracking-widest text-xs shadow-2xl hover:scale-105 transition-transform duration-300 text-center w-full sm:w-auto">
+            Schedule Private Pickup
+          </a>
+          <a href="https://wa.me/919999999999"
+            class="px-8 py-5 bg-white text-navyPrimary border-2 border-slate-200 rounded-2xl font-bold text-base hover:border-goldAccent transition flex items-center justify-center gap-2 w-full sm:w-auto">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" class="w-5" alt="WhatsApp">
+            WhatsApp Now
+          </a>
+        </div>
+
+        <div class="mt-12 flex items-center gap-8 grayscale opacity-60">
+          <div class="text-center">
+            <p class="font-bold text-navyPrimary">Free Pickup</p>
+            <span class="text-xs uppercase tracking-widest">& Delivery</span>
+          </div>
+          <div class="w-px h-10 bg-slate-300"></div>
+          <div class="text-center">
+            <p class="font-bold text-navyPrimary">24h Express</p>
+            <span class="text-xs uppercase tracking-widest">Turnaround</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative reveal-up delay-300 md:block">
+        <div class="relative z-10 rounded-[2.5rem] overflow-hidden shadow-2xl floating">
+          <img src="hero.png" alt="Premium Dry Cleaing Interior" class="w-full h-full object-cover">
+        </div>
+        <!-- Glass Overlay Badge -->
+        <div class="absolute -bottom-10 -left-10 glass-card p-8 rounded-3xl z-20 max-w-[280px] floating-icon">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="flex -space-x-2">
+              <span
+                class="w-8 h-8 rounded-full bg-slate-200 border-2 border-white flex items-center justify-center text-[10px]">👤</span>
+              <span
+                class="w-8 h-8 rounded-full bg-slate-300 border-2 border-white flex items-center justify-center text-[10px]">👤</span>
+              <span
+                class="w-8 h-8 rounded-full bg-goldAccent border-2 border-white flex items-center justify-center text-[10px]">★</span>
+            </div>
+            <span class="text-sm font-bold text-navyPrimary">4.9/5 Rating</span>
+          </div>
+          <p class="text-xs text-slate-500 italic">"Best dry cleaning service in South Delhi! My silk gowns look better
+            than new."</p>
+        </div>
+      </div>
+  </section>
+
+  <section class="py-16 bg-white border-y border-slate-100 overflow-hidden">
+        <div class="container mx-auto px-6">
+            <p class="text-center text-xs font-bold uppercase tracking-[0.3em] text-slate-400 mb-10">Trusted to Care for the World's Finest Brands</p>
+            <div class="flex flex-wrap justify-center gap-12 md:gap-24 opacity-30 grayscale hover:grayscale-0 transition-all duration-700">
+        <span class="text-2xl font-serif">GUCCI</span>
+        <span class="text-2xl font-serif tracking-widest">PRADA</span>
+        <span class="text-2xl font-serif italic">LOUIS VUITTON</span>
+        <span class="text-2xl font-serif">DIOR</span>
+        <span class="text-2xl font-serif tracking-tighter">CHANEL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Stats -->
+  <section class="py-16 bg-white border-y border-slate-100">
+    <div class="container mx-auto grid grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="text-center reveal-up">
+        <h3 class="text-4xl md:text-5xl font-bold text-navyPrimary mb-2 counter-val" data-target="15000">0</h3>
+        <p class="text-slate-500 font-medium uppercase tracking-tighter text-sm">Garments Cleaned</p>
+      </div>
+      <div class="text-center reveal-up delay-100">
+        <h3 class="text-4xl md:text-5xl font-bold text-navyPrimary mb-2 counter-val" data-target="4500">0</h3>
+        <p class="text-slate-500 font-medium uppercase tracking-tighter text-sm">Happy Members</p>
+      </div>
+      <div class="text-center reveal-up delay-200">
+        <h3 class="text-4xl md:text-5xl font-bold text-navyPrimary mb-2 counter-val" data-target="12">0</h3>
+        <p class="text-slate-500 font-medium uppercase tracking-tighter text-sm">Service Areas</p>
+      </div>
+      <div class="text-center reveal-up delay-300">
+        <h3 class="text-4xl md:text-5xl font-bold text-navyPrimary mb-2 counter-val" data-target="150">0</h3>
+        <p class="text-slate-500 font-medium uppercase tracking-tighter text-sm">Corporate Partners</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-24 px-6 md:px-12 bg-slate-50">
+    <div class="container mx-auto text-center mb-16 reveal-up">
+      <h2 class="text-goldAccent font-bold uppercase tracking-[0.3em] mb-4 text-sm">Exquisite Services</h2>
+      <p class="text-4xl md:text-5xl font-bold text-navyPrimary mb-6">Meticulous Care for Every Fiber</p>
+      <div class="w-20 h-1 bg-goldAccent mx-auto"></div>
+    </div>
+
+    <div class="container mx-auto grid md:grid-cols-3 gap-8">
+      <!-- Service 1 -->
+      <div class="glass-card p-10 rounded-[2rem] service-card reveal-up">
+        <div class="w-16 h-16 bg-navyPrimary/5 rounded-2xl flex items-center justify-center mb-8 service-icon">
+          <span class="text-4xl">👔</span>
+        </div>
+        <h3 class="text-2xl font-bold text-navyPrimary mb-4">Luxury Dry Cleaning</h3>
+        <p class="text-slate-600 mb-8 leading-relaxed">Eco-friendly solvents and expert handling for silks, wools, and
+          designer wear. Perfect for wedding attire.</p>
+        <a href="#contact" class="text-goldAccent font-bold flex items-center gap-2 hover:translate-x-2 transition">Book
+          Service →</a>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="glass-card p-10 rounded-[2rem] service-card reveal-up delay-100">
+        <div class="w-16 h-16 bg-navyPrimary/5 rounded-2xl flex items-center justify-center mb-8">
+          <span class="text-4xl">🫧</span>
+        </div>
+        <h3 class="text-2xl font-bold text-navyPrimary mb-4">Premium Laundry</h3>
+        <p class="text-slate-600 mb-8 leading-relaxed">Hygienic wash using premium detergents and fabric softeners. We
+          categorize by color and fabric type.</p>
+        <a href="#contact" class="text-goldAccent font-bold flex items-center gap-2 hover:translate-x-2 transition">Book
+          Service →</a>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="glass-card p-10 rounded-[2rem] service-card reveal-up delay-200">
+        <div class="w-16 h-16 bg-navyPrimary/5 rounded-2xl flex items-center justify-center mb-8">
+          <span class="text-4xl">💨</span>
+        </div>
+        <h3 class="text-2xl font-bold text-navyPrimary mb-4">Steam Ironing</h3>
+        <p class="text-slate-600 mb-8 leading-relaxed">State-of-the-art steam press for a crisp, wrinkle-free finish.
+          Zero shine or burn marks guaranteed.</p>
+        <a href="#contact" class="text-goldAccent font-bold flex items-center gap-2 hover:translate-x-2 transition">Book
+          Service →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="py-24 bg-white px-6 md:px-12">
+    <div class="container mx-auto grid lg:grid-cols-2 gap-20 items-center">
+      <div class="reveal-left">
+        <h2 class="text-goldAccent font-bold uppercase tracking-[0.3em] mb-4 text-sm">Why Elite Clients Choose Us</h2>
+        <p class="text-4xl md:text-5xl font-bold text-navyPrimary mb-10">Unmatched Quality, <br> Unrivaled Convenience
+        </p>
+
+        <div class="space-y-8">
+          <div class="flex gap-6">
+            <div class="text-3xl text-goldAccent">🛡️</div>
+            <div>
+              <h4 class="text-xl font-bold text-navyPrimary mb-2">Fabric-Safe Technology</h4>
+              <p class="text-slate-500">We use PH-balanced detergents and temperature-controlled cycles for every unique
+                garment type.</p>
+            </div>
+          </div>
+          <div class="flex gap-6">
+            <div class="text-3xl text-goldAccent">🚚</div>
+            <div>
+              <h4 class="text-xl font-bold text-navyPrimary mb-2">Punctual Logistics</h4>
+              <p class="text-slate-500">Our GPS-enabled delivery fleet ensures your pickup and drop-off is always on
+                schedule.</p>
+            </div>
+          </div>
+          <div class="flex gap-6">
+            <div class="text-3xl text-goldAccent">💎</div>
+            <div>
+              <h4 class="text-xl font-bold text-navyPrimary mb-2">Luxury Finishing</h4>
+              <p class="text-slate-500">From custom hangers to acid-free tissue paper packing, we deliver excellence.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-4 reveal-right delay-300">
+        <div class="space-y-4 pt-12">
+          <img src="laundry.png" class="rounded-3xl shadow-lg border-4 border-white h-64 w-full object-cover"
+            alt="Laundry Process">
+          <img src="dryclean.png" class="rounded-3xl shadow-lg border-4 border-white h-64 w-full object-cover"
+            alt="Clean Clothes">
+        </div>
+        <div class="space-y-4">
+          <img src="ironing.png" class="rounded-3xl shadow-lg border-4 border-white h-64 w-full object-cover"
+            alt="Ironing Service">
+          <img src="packaging.png" class="rounded-3xl shadow-lg border-4 border-white h-64 w-full object-cover"
+            alt="Dry Cleaning">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bridal & Couture Care Highlight -->
+  <section class="py-24 bg-navyPrimary text-white overflow-hidden relative">
+    <div class="container mx-auto px-6 md:px-12 grid lg:grid-cols-2 gap-16 items-center">
+      <div class="relative h-[500px] rounded-[3rem] overflow-hidden shadow-2xl reveal-up">
+        <img src="bridal.png" alt="Bridal Wear Care" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-navyPrimary/20"></div>
+      </div>
+      <div class="reveal-up delay-300">
+        <h2 class="text-goldAccent font-bold uppercase tracking-[0.3em] mb-4 text-sm">Wedding & Couture</h2>
+        <p class="text-4xl md:text-5xl font-bold mb-8">Heirloom Quality Care for Your Special Day</p>
+        <p class="text-white/60 mb-10 leading-relaxed text-lg">
+          We specialize in the meticulous cleaning and preservation of bridal sarees, wedding gowns, and designer
+          Sherwanis. Our artisans handle complex embroidery and delicate gold-thread work by hand.
+        </p>
+        <div class="flex gap-12">
+          <div class="text-center">
+            <span class="block text-4xl font-bold text-goldAccent">99.9%</span>
+            <p class="text-[10px] uppercase tracking-widest text-white/40 mt-1 font-bold">Stain Removal</p>
+          </div>
+          <div class="text-center">
+            <span class="block text-4xl font-bold text-goldAccent">Luxury</span>
+            <p class="text-[10px] uppercase tracking-widest text-white/40 mt-1 font-bold">Preservation Box</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="py-24 bg-slate-50 px-6 md:px-12">
+    <div class="container mx-auto text-center mb-16 reveal-up">
+      <h2 class="text-goldAccent font-bold uppercase tracking-[0.3em] mb-4 text-sm">Visual Excellence</h2>
+      <p class="text-4xl font-bold text-navyPrimary">Our Handiwork in Focus</p>
+    </div>
+    <div class="container mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 reveal-up">
+      <div class="group relative overflow-hidden rounded-2xl h-64 shadow-md">
+        <img src="machines.png" class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+          alt="Clothes on hangers">
+        <div
+          class="absolute inset-0 bg-navyPrimary/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white font-bold p-4 text-center">
+          Modern Facility</div>
+      </div>
+      <div class="group relative overflow-hidden rounded-2xl h-64 shadow-md md:mt-12">
+        <img src="fabric.png" class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+          alt="Folding laundry">
+        <div
+          class="absolute inset-0 bg-navyPrimary/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white font-bold p-4 text-center">
+          Delicate Fabric Care</div>
+      </div>
+      <div class="group relative overflow-hidden rounded-2xl h-64 shadow-md">
+        <img src="ironing.png" class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+          alt="Ironing station">
+        <div
+          class="absolute inset-0 bg-navyPrimary/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white font-bold p-4 text-center">
+          State-of-the-art Press</div>
+      </div>
+      <div class="group relative overflow-hidden rounded-2xl h-64 shadow-md md:mt-12">
+        <img src="packaging.png" class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+          alt="Dry cleaning machine">
+        <div
+          class="absolute inset-0 bg-navyPrimary/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white font-bold p-4 text-center">
+          Premium Packaging</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-24 luxury-gradient text-white overflow-hidden relative">
+    <div class="absolute inset-0 opacity-5">
+      <div class="absolute top-0 right-0 w-96 h-96 bg-white blur-3xl rounded-full"></div>
+    </div>
+
+    <div class="container mx-auto grid lg:grid-cols-2 gap-20 items-center px-6 md:px-12 relative z-10">
+      <div class="reveal-up">
+        <h2 class="text-goldAccent font-bold uppercase tracking-[0.3em] mb-4 text-sm">Transparent Pricing</h2>
+        <p class="text-4xl md:text-5xl font-bold mb-8 leading-tight">Affordable Luxury <br> Starting from ₹7</p>
+        <ul class="space-y-6">
+          <li class="flex items-start gap-4">
+            <div class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center text-goldAccent">✓</div>
+            <div>
+              <p class="font-bold text-xl">Dry Clean: ₹40/kg</p>
+              <span class="text-sm text-white/60 text-sm">Ideal for rugs, curtains, and heavy woolens.</span>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center text-goldAccent">✓</div>
+            <div>
+              <p class="font-bold text-xl">Ironing: ₹7 / piece</p>
+              <span class="text-sm text-white/60 text-sm">Crisp finish for shirts and formal trousers.</span>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center text-goldAccent">✓</div>
+            <div>
+              <p class="font-bold text-xl">Express: Delivery in 24h</p>
+              <span class="text-sm text-white/60 text-sm">Nominal surcharge for rapid turnaround needs.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="reveal-up delay-300">
+        <div class="bg-white rounded-[2.5rem] p-10 text-navyPrimary shadow-2xl">
+          <h4 class="text-center text-2xl font-bold mb-8">Estimate Your Order</h4>
+          <div class="space-y-6 mb-10">
+            <div class="flex justify-between items-center pb-4 border-b">
+              <span>Suit (3 Piece)</span>
+              <span class="font-bold text-goldAccent">₹350</span>
+            </div>
+            <div class="flex justify-between items-center pb-4 border-b">
+              <span>Saree (Heavy)</span>
+              <span class="font-bold text-goldAccent">₹280</span>
+            </div>
+            <div class="flex justify-between items-center pb-4 border-b">
+              <span>Shirt / Jeans</span>
+              <span class="font-bold text-goldAccent">₹90</span>
+            </div>
+          </div>
+          <a href="#contact"
+            class="block text-center py-5 bg-goldAccent text-white rounded-xl font-bold text-lg hover:brightness-110 transition btn-premium shadow-lg">Get
+            Custom Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section class="py-24 bg-white px-6 md:px-12">
+    <div class="container mx-auto text-center mb-20 reveal-up">
+      <h2 class="text-goldAccent font-bold uppercase tracking-[0.3em] mb-4 text-sm">Your Journey</h2>
+      <p class="text-4xl md:text-5xl font-bold text-navyPrimary">Effortless Pick-to-Drop</p>
+    </div>
+
+    <div class="container mx-auto grid md:grid-cols-4 gap-8 relative">
+      <div class="absolute top-1/2 left-0 w-full h-0.5 bg-slate-100 -translate-y-1/2 hidden md:block"></div>
+
+      <!-- Step 1 -->
+      <div class="relative z-10 text-center reveal-up">
+        <div
+          class="w-20 h-20 luxury-gradient rounded-full mx-auto flex items-center justify-center text-white text-3xl font-bold mb-6 shadow-xl border-8 border-white">
+          01</div>
+        <h4 class="text-xl font-bold text-navyPrimary mb-2">Book Pickup</h4>
+        <p class="text-slate-500 text-sm px-4">Via Website, App, or WhatsApp</p>
+      </div>
+      <!-- Step 2 -->
+      <div class="relative z-10 text-center reveal-up delay-100">
+        <div
+          class="w-20 h-20 luxury-gradient rounded-full mx-auto flex items-center justify-center text-white text-3xl font-bold mb-6 shadow-xl border-8 border-white">
+          02</div>
+        <h4 class="text-xl font-bold text-navyPrimary mb-2">We Collect</h4>
+        <p class="text-slate-500 text-sm px-4">Doorstep pickup at your convenience</p>
+      </div>
+      <!-- Step 3 -->
+      <div class="relative z-10 text-center reveal-up delay-200">
+        <div
+          class="w-20 h-20 luxury-gradient rounded-full mx-auto flex items-center justify-center text-white text-3xl font-bold mb-6 shadow-xl border-8 border-white">
+          03</div>
+        <h4 class="text-xl font-bold text-navyPrimary mb-2">Expert Care</h4>
+        <p class="text-slate-500 text-sm px-4">Quality check & premium cleaning</p>
+      </div>
+      <!-- Step 4 -->
+      <div class="relative z-10 text-center reveal-up delay-300">
+        <div
+          class="w-20 h-20 luxury-gradient rounded-full mx-auto flex items-center justify-center text-white text-3xl font-bold mb-6 shadow-xl border-8 border-white">
+          04</div>
+        <h4 class="text-xl font-bold text-navyPrimary mb-2">Fresh Delivery</h4>
+        <p class="text-slate-500 text-sm px-4">Ready-to-wear garments delivered</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Areas & FAQ Split -->
+  <section id="areas" class="py-24 bg-slate-50">
+    <div class="container mx-auto grid lg:grid-cols-2 gap-20 px-6 md:px-12">
+
+      <!-- Areas -->
+      <div class="reveal-up">
+        <h2 class="text-goldAccent font-bold uppercase tracking-[0.3em] mb-4 text-sm">Service Areas</h2>
+        <p class="text-4xl font-bold text-navyPrimary mb-8">Serving South Delhi's Finest Localities</p>
+        <div class="grid grid-cols-2 gap-4">
+          <div
+            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:border-goldAccent transition cursor-default">
+            <p class="font-bold text-navyPrimary mb-1">Chhatarpur</p>
+            <span class="text-xs text-slate-400">Main Rd, DLF, 60 ft Rd</span>
+          </div>
+          <div
+            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:border-goldAccent transition cursor-default">
+            <p class="font-bold text-navyPrimary mb-1">Saket</p>
+            <span class="text-xs text-slate-400">J-Block, PVR, Select City</span>
+          </div>
+          <div
+            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:border-goldAccent transition cursor-default">
+            <p class="font-bold text-navyPrimary mb-1">Vasant Kunj</p>
+            <span class="text-xs text-slate-400">Pocket 1-8, C-Block</span>
+          </div>
+          <div
+            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:border-goldAccent transition cursor-default">
+            <p class="font-bold text-navyPrimary mb-1">Ghitorni</p>
+            <span class="text-xs text-slate-400">Village, MG Road</span>
+          </div>
+        </div>
+        <p class="mt-8 text-slate-500 text-sm italic">*Outside coverage area? Contact us for specialized bulk corporate
+          pickups.</p>
+      </div>
+
+      <!-- FAQ -->
+      <div id="faq" class="reveal-up">
+        <h2 class="text-goldAccent font-bold uppercase tracking-[0.3em] mb-4 text-sm">Questions?</h2>
+        <p class="text-4xl font-bold text-navyPrimary mb-8">Common Inquiries</p>
+
+        <div class="space-y-4">
+          <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <div
+              class="faq-question px-8 py-6 flex justify-between items-center cursor-pointer font-bold text-navyPrimary">
+              Is the pickup and delivery really free?
+              <span class="text-goldAccent">+</span>
+            </div>
+            <div class="faq-answer px-8 overflow-hidden transition-all duration-500 max-h-0">
+              <p class="pb-6 text-slate-500">Yes, we provide complimentary doorstep pickup and delivery for all orders
+                above ₹499 within our primary service zones.</p>
+            </div>
+          </div>
+
+          <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <div
+              class="faq-question px-8 py-6 flex justify-between items-center cursor-pointer font-bold text-navyPrimary">
+              What is the turnaround time?
+              <span class="text-goldAccent">+</span>
+            </div>
+            <div class="faq-answer px-8 overflow-hidden transition-all duration-500 max-h-0">
+              <p class="pb-6 text-slate-500">Our standard turnaround time is 48-72 hours. However, we offer an Express
+                Service with delivery within 24 hours.</p>
+            </div>
+          </div>
+
+          <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <div
+              class="faq-question px-8 py-6 flex justify-between items-center cursor-pointer font-bold text-navyPrimary">
+              How do I pay?
+              <span class="text-goldAccent">+</span>
+            </div>
+            <div class="faq-answer px-8 overflow-hidden transition-all duration-500 max-h-0">
+              <p class="pb-6 text-slate-500">We accept Cash on Delivery, GPay, PhonePe, and all major Credit/Debit Cards
+                via our secured delivery handheld devices.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Booking -->
+  <section id="contact" class="py-24 bg-white">
+    <div class="container mx-auto px-6 md:px-12 grid lg:grid-cols-5 gap-12">
+
+      <div class="lg:col-span-2 reveal-up">
+        <h2
+          class="text-4xl font-bold text-navyPrimary mb-8 leading-snug underline decoration-goldAccent decoration-4 underline-offset-8">
+          Reserve Your <br> Premium Service</h2>
+        <div class="space-y-8">
+          <div class="flex items-center gap-6">
+            <div class="w-14 h-14 bg-goldAccent/10 rounded-full flex items-center justify-center text-goldAccent">📞
+            </div>
+            <div>
+              <p class="text-sm text-slate-400 font-bold uppercase tracking-widest">Call Center</p>
+              <p class="text-xl font-bold text-navyPrimary">+91 99999 99999</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-6">
+            <div class="w-14 h-14 bg-goldAccent/10 rounded-full flex items-center justify-center text-goldAccent">📍
+            </div>
+            <div>
+              <p class="text-sm text-slate-400 font-bold uppercase tracking-widest">Flagship Store</p>
+              <p class="text-xl font-bold text-navyPrimary">Main Chhatarpur Road, Near Metro Pillar 104, Delhi</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-6">
+            <div class="w-14 h-14 bg-goldAccent/10 rounded-full flex items-center justify-center text-goldAccent">⏰
+            </div>
+            <div>
+              <p class="text-sm text-slate-400 font-bold uppercase tracking-widest">Working Hours</p>
+              <p class="text-xl font-bold text-navyPrimary">Mon - Sun: 08:00 AM - 10:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-3 reveal-up delay-200">
+        <form id="booking-form"
+          class="bg-slate-50 p-10 rounded-[2.5rem] border border-slate-100 shadow-sm grid md:grid-cols-2 gap-6">
+          <div class="col-span-2 md:col-span-1">
+            <label class="block text-sm font-bold text-slate-600 mb-2">FullName</label>
+            <input type="text" required
+              class="w-full bg-white border-2 border-transparent focus:border-goldAccent rounded-xl p-4 transition-all"
+              placeholder="Enter name">
+          </div>
+          <div class="col-span-2 md:col-span-1">
+            <label class="block text-sm font-bold text-slate-600 mb-2">PhoneNumber</label>
+            <input type="tel" required
+              class="w-full bg-white border-2 border-transparent focus:border-goldAccent rounded-xl p-4 transition-all"
+              placeholder="+91 00000 00000">
+          </div>
+          <div class="col-span-2">
+            <label class="block text-sm font-bold text-slate-600 mb-2">Pickup Address</label>
+            <input type="text" required
+              class="w-full bg-white border-2 border-transparent focus:border-goldAccent rounded-xl p-4 transition-all"
+              placeholder="House No, Society, Area Name">
+          </div>
+          <div class="col-span-2 md:col-span-1">
+            <label class="block text-sm font-bold text-slate-600 mb-2">ServiceType</label>
+            <select
+              class="w-full bg-white border-2 border-transparent focus:border-goldAccent rounded-xl p-4 outline-none">
+              <option>Dry Cleaning</option>
+              <option>Premium Laundry</option>
+              <option>Steam Press</option>
+              <option>Designer Wear Care</option>
+            </select>
+          </div>
+          <div class="col-span-2 md:col-span-1">
+            <label class="block text-sm font-bold text-slate-600 mb-2">PreferredDate</label>
+            <input type="date"
+              class="w-full bg-white border-2 border-transparent focus:border-goldAccent rounded-xl p-4">
+          </div>
+          <div class="col-span-2">
+            <button type="submit"
+              class="w-full py-5 bg-navyPrimary text-white rounded-xl font-bold text-lg hover:bg-navyPrimary/90 transition shadow-lg btn-premium">Request
+              VIP Pickup →</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navyPrimary text-white pt-20 pb-10">
+    <div class="container mx-auto px-6 md:px-12 grid md:grid-cols-4 gap-12 mb-20 border-b border-white/10 pb-20">
+      <div class="col-span-2">
+        <div class="flex items-center gap-2 mb-8">
+          <div
+            class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center text-goldAccent font-bold text-xl">
+            W</div>
+          <span class="font-bold text-2xl tracking-tight uppercase">WOW Dry Cleaner</span>
+        </div>
+        <p class="text-white/50 text-lg leading-relaxed max-w-sm mb-8">Redefining laundry with a blend of artisanal care
+          and modern convenience. South Delhi's most trusted wardrobe custodians.</p>
+        <div class="flex gap-4">
+          <span
+            class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-goldAccent transition cursor-pointer">In</span>
+          <span
+            class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-goldAccent transition cursor-pointer">Fb</span>
+          <span
+            class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-goldAccent transition cursor-pointer">X</span>
+        </div>
+      </div>
+
+      <div>
+        <h5 class="text-goldAccent font-bold mb-8 uppercase tracking-widest text-sm">Quick Links</h5>
+        <ul class="space-y-4 text-white/60">
+          <li><a href="#services" class="hover:text-goldAccent transition">Our Services</a></li>
+          <li><a href="#pricing" class="hover:text-goldAccent transition">Pricing Guide</a></li>
+          <li><a href="#areas" class="hover:text-goldAccent transition">Coverage Area</a></li>
+          <li><a href="#contact" class="hover:text-goldAccent transition">Book Pickup</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-white font-bold mb-8">Support</h4>
+        <ul class="space-y-4 text-sm">
+          <li><a href="help-center.html" class="hover:text-goldAccent transition">Help Center</a></li>
+          <li><a href="feedback.html" class="hover:text-goldAccent transition">Feedback</a></li>
+          <li><a href="privacy-policy.html" class="hover:text-goldAccent transition">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html" class="hover:text-goldAccent transition">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div
+      class="container mx-auto px-6 md:px-12 flex flex-col md:row justify-between items-center text-sm text-white/30 gap-4">
+      <p>&copy; 2026 WOW DRY CLEANER PVT LTD. All Rights Reserved.</p>
+      <p>Designed with Luxury in Mind</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+
+  <!-- Mobile CTA Bar -->
+  <div class="mobile-bottom-nav">
+    <a href="tel:+919999999999" class="flex flex-col items-center text-navyPrimary font-bold text-[10px]">
+      <span class="text-lg">📞</span> Call
+    </a>
+    <a href="#contact" class="px-6 py-2 bg-navyPrimary text-white rounded-full text-xs font-bold btn-premium">Book
+      Now</a>
+     <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center text-[#25D366] font-bold text-[10px]">
+       <span class="text-lg">💬</span> Chat
+     </a>
+  </div>
+
+  <!-- Premium Floating Buttons -->
+  <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer"
+    class="fixed bottom-8 right-8 z-[1000] w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition duration-300">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" class="w-8" alt="WhatsApp">
+  </a>
+
+  <!-- Premium Chatbot Widget -->
+  <div id="concierge-chat" class="fixed bottom-24 left-8 z-[100] hidden flex-col w-80 md:w-96 glass-card rounded-[2rem] overflow-hidden shadow-2xl transition-all duration-500 scale-90 opacity-0 origin-bottom-left">
+    <div class="luxury-gradient p-6 text-white flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center text-xl">🤵</div>
+        <div>
+          <p class="font-bold">Aditya</p>
+          <p class="text-[10px] uppercase tracking-widest text-white/60">Online • WOW Concierge</p>
+        </div>
+      </div>
+      <button id="close-chat" class="text-2xl hover:rotate-90 transition duration-300">✕</button>
+    </div>
+    <div class="p-6 h-[450px] overflow-y-auto bg-white/50 space-y-6" id="chat-content">
+      <!-- Original Welcome & Actions -->
+      <div id="chat-main-menu" class="space-y-4">
+        <div class="bg-white p-4 rounded-2xl rounded-tl-none shadow-sm max-w-[85%]">
+            <p class="text-sm text-navyPrimary font-medium">Hello! I'm <b>Aditya</b>, your personal wardrobe concierge. How can I assist you today?</p>
+        </div>
+        <div class="flex flex-col gap-3">
+            <button onclick="window.location.hash='#pricing'" class="text-xs font-bold py-4 px-5 bg-slate-100 text-navyPrimary rounded-2xl hover:bg-navyPrimary hover:text-white transition-all text-left flex items-center justify-between border border-slate-200 shadow-sm">
+                <span>📜 View Pricing Schedule</span>
+                <span class="opacity-50">→</span>
+            </button>
+            <button onclick="window.location.hash='#services'" class="text-xs font-bold py-4 px-5 bg-slate-100 text-navyPrimary rounded-2xl hover:bg-navyPrimary hover:text-white transition-all text-left flex items-center justify-between border border-slate-200 shadow-sm">
+                <span>👔 Specialized Fabric Care</span>
+                <span class="opacity-50">→</span>
+            </button>
+            <button id="trigger-chat-form" class="text-xs font-bold py-4 px-5 luxury-gradient text-white rounded-2xl shadow-xl hover:scale-105 transition-all text-left flex items-center justify-between">
+                <span>✨ Start Private Booking</span>
+                <span class="text-lg">📋</span>
+            </button>
+            <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="text-xs font-bold py-4 px-5 bg-green-50 text-green-700 rounded-2xl hover:bg-green-600 hover:text-white transition-all text-left flex items-center justify-between border border-green-100">
+                <span>💬 Direct WhatsApp Support</span>
+                <span class="opacity-50">→</span>
+            </a>
+        </div>
+      </div>
+      
+      <!-- The Booking Form (Initially Hidden) -->
+      <div id="chat-booking-container" class="hidden space-y-4 animate-fadeIn">
+        <button id="back-to-menu" class="text-[10px] font-bold text-slate-400 uppercase tracking-widest flex items-center gap-2 mb-2 hover:text-navyPrimary transition">← Back to Menu</button>
+        <div class="bg-white p-4 rounded-2xl rounded-tl-none shadow-sm">
+            <p class="text-sm text-navyPrimary">Please provide your details for the logistics team.</p>
+        </div>
+        <form id="chat-booking-form" class="space-y-3 bg-white p-5 rounded-2xl shadow-xl border border-slate-100">
+          <div>
+            <label class="text-[10px] uppercase font-bold text-slate-400">FullName</label>
+            <input type="text" id="chat-name" required class="w-full bg-slate-50 border-none rounded-lg p-3 text-sm focus:ring-2 focus:ring-goldAccent" placeholder="Enter name">
+          </div>
+          <div>
+            <label class="text-[10px] uppercase font-bold text-slate-400">PhoneNumber</label>
+            <input type="tel" id="chat-phone" required class="w-full bg-slate-50 border-none rounded-lg p-3 text-sm focus:ring-2 focus:ring-goldAccent" placeholder="+91 00000 00000">
+          </div>
+          <div>
+            <label class="text-[10px] uppercase font-bold text-slate-400">Address</label>
+            <textarea id="chat-address" required class="w-full bg-slate-50 border-none rounded-lg p-3 text-sm focus:ring-2 focus:ring-goldAccent" rows="2" placeholder="Your pickup location"></textarea>
+          </div>
+          <button type="submit" class="w-full py-4 luxury-gradient text-white rounded-xl font-bold text-xs uppercase tracking-widest hover:scale-105 transition-transform duration-300 shadow-xl">
+            Confirm & Sync to Excel
+          </button>
+        </form>
+      </div>
+
+      <!-- Success State -->
+      <div id="chat-success-msg" class="hidden bg-green-50 p-6 rounded-3xl border border-green-100 text-center animate-fadeIn">
+        <span class="text-4xl">🤴</span>
+        <p class="text-sm font-bold text-green-700 mt-4">Order Received, Your Majesty!</p>
+        <p class="text-[11px] text-green-600 mt-2">Our concierge will contact you within 15 minutes to confirm the pickup.</p>
+        <button onclick="location.reload()" class="mt-6 text-[10px] font-bold text-green-700 uppercase tracking-[0.2em] underline">Finish Session</button>
+      </div>
+    </div>
+    <div class="p-4 bg-white border-t border-slate-100 text-center">
+        <p class="text-[9px] text-slate-400 uppercase tracking-widest font-bold">End-to-End Secure Sync</p>
+    </div>
+  </div>
+
+  <button id="chat-toggle" class="fixed bottom-8 left-8 w-16 h-16 luxury-gradient rounded-full shadow-2xl flex items-center justify-center text-2xl z-[101] hover:scale-110 transition-transform duration-300">
+    <span id="chat-icon-open">💬</span>
+  </button>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "WOW Dry Cleaner",
+      "image": "hero.png",
+      "@id": "",
+      "url": "https://wowdrycleaner.com",
+      "telephone": "+91-9999999999",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Main Chhatarpur Road",
+        "addressLocality": "Delhi",
+        "postalCode": "110074",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 28.5029,
+        "longitude": 77.1856
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "sameAs": [
+        "https://facebook.com/wowdrycleaner",
+        "https://instagram.com/wowdrycleaner"
+      ],
+      "priceRange": ""
+    }
+    </script>
+</body>
+
+</html>

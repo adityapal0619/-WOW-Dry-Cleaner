@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | WOW Dry Cleaner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Outfit', sans-serif; color: #0A1F44; }
+        .luxury-gradient { background: linear-gradient(135deg, #0A1F44 0%, #1E3A8A 100%); }
+        .bg-navyPrimary { background-color: #0A1F44; }
+        .gold-text { color: #C5A059; }
+        body { animation: pageIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        @keyframes pageIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+    <nav class="bg-white/80 backdrop-blur-md py-6 px-12 flex justify-between items-center shadow-sm sticky top-0 z-50">
+        <a href="index.html" class="home-link flex items-center gap-2 font-bold text-2xl tracking-tight text-navyPrimary">
+            <div class="w-8 h-8 luxury-gradient rounded flex items-center justify-center text-white text-sm">W</div>
+            WOW <span class="gold-text">Dry Cleaner</span>
+        </a>
+        <div class="aura-container">
+            <a href="index.html" class="aura-content px-8 py-3 bg-white text-navyPrimary rounded-2xl font-bold uppercase tracking-widest text-xs hover:text-goldAccent transition flex items-center gap-3">
+                <span>←</span> EXIT TO HOME
+            </a>
+        </div>
+    </nav>
+
+    <main class="container mx-auto max-w-4xl py-20 px-6">
+        <h1 class="text-5xl font-bold mb-12">Terms of Service</h1>
+        <p class="text-slate-500 mb-8 italic">Effective Date: April 21, 2026</p>
+
+        <section class="space-y-10 text-slate-700 leading-relaxed">
+            <div class="reveal-up">
+                <h2 class="text-2xl font-bold mb-4 text-navyPrimary">1. Service Scope</h2>
+                <p>WOW Dry Cleaner provides professional dry cleaning, laundry, and ironing services. By using our service, you agree to provide accurate information regarding the care requirements of your garments.</p>
+            </div>
+
+            <div class="reveal-up">
+                <h2 class="text-2xl font-bold mb-4 text-navyPrimary">2. Liability Policy</h2>
+                <p>While we take maximal care with every fabric, we are not responsible for damage resulting from inherent manufacturer defects, weak fibers, or undisclosed care instructions. Our maximum liability for any item is 5x the cleaning cost.</p>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold mb-4 text-navyPrimary">3. Pickup & Delivery</h2>
+                <p>Free pickup and delivery are subject to a minimum order value as specified on our pricing page. We reserve the right to reschedule due to traffic, weather, or operational constraints.</p>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold mb-4 text-navyPrimary">4. Payment</h2>
+                <p>Payment is due upon delivery. We accept cash, UPI, and major cards. Non-payment may result in withholding of garments until the balance is cleared.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-navyPrimary text-white pt-24 pb-12 px-6 md:px-12 border-t border-white/5">
+        <div class="container mx-auto grid lg:grid-cols-3 gap-20 mb-20">
+            <div class="reveal-up">
+                <div class="flex items-center gap-2 mb-8">
+                    <div class="w-10 h-10 luxury-gradient rounded-lg flex items-center justify-center text-white font-bold text-xl">W</div>
+                    <span class="font-bold text-2xl tracking-tight uppercase">WOW Dry Cleaner</span>
+                </div>
+                <p class="text-white/50 leading-relaxed max-w-sm mb-8">Redefining laundry with a blend of artisanal care and modern convenience. South Delhi's most trusted wardrobe custodians.</p>
+                <div class="flex gap-4">
+                    <span class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-goldAccent transition cursor-pointer">In</span>
+                    <span class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-goldAccent transition cursor-pointer">Fb</span>
+                    <span class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-goldAccent transition cursor-pointer">X</span>
+                </div>
+            </div>
+            
+            <div class="reveal-up delay-100">
+                <h5 class="text-goldAccent font-bold mb-8 uppercase tracking-widest text-sm">Services</h5>
+                <ul class="space-y-4 text-white/60">
+                    <li><a href="index.html#services" class="hover:text-goldAccent transition">Couture Care</a></li>
+                    <li><a href="index.html#services" class="hover:text-goldAccent transition">Dry Cleaning</a></li>
+                    <li><a href="index.html#services" class="hover:text-goldAccent transition">Premium Laundry</a></li>
+                    <li><a href="index.html#services" class="hover:text-goldAccent transition">Steam Ironing</a></li>
+                </ul>
+            </div>
+
+            <div class="reveal-up delay-200">
+                <h5 class="text-goldAccent font-bold mb-8 uppercase tracking-widest text-sm">Support & Legal</h5>
+                <ul class="space-y-4 text-white/60">
+                    <li><a href="help-center.html" class="hover:text-goldAccent transition">Help Center</a></li>
+                    <li><a href="feedback.html" class="hover:text-goldAccent transition">Feedback</a></li>
+                    <li><a href="privacy-policy.html" class="hover:text-goldAccent transition">Privacy Policy</a></li>
+                    <li><a href="terms-of-service.html" class="hover:text-goldAccent transition">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container mx-auto px-6 border-t border-white/5 pt-12 flex flex-col md:row justify-between items-center text-xs text-white/30 gap-4">
+            <p>&copy; 2026 WOW DRY CLEANER PVT LTD. All Rights Reserved.</p>
+            <p>Designed for Wardrobe Excellence</p>
+        </div>
+    </footer>
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal-up').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
